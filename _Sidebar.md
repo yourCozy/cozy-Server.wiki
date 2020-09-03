@@ -16,7 +16,7 @@
 ***
 
 * MAIN - 지역🌏
-  * [지역별 조회⭕️]()
+  * [지역별 책방 조회⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%A7%80%EC%97%AD%EB%B3%84-%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
 
 ***
 
