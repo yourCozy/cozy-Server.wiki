@@ -1,1 +1,35 @@
-Welcome to the cozy-Server wiki!
+# Home📚
+
+* Cozy 회원 되기😋
+  * [로그인]()
+  * [회원가입] ()
+
+***
+
+* MAIN - 추천👍
+  * [책방 8개 추천](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-8%EA%B0%9C-%EC%B6%94%EC%B2%9C)
+  * [책방 자세히](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%9E%90%EC%84%B8%ED%9E%88)
+  * [책방 자세히_활동 탭](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%9E%90%EC%84%B8%ED%9E%88_%ED%99%9C%EB%8F%99-%ED%83%AD)
+
+
+***
+
+* MAIN - 지역🌏
+
+
+***
+
+* MAIN - 활동💖
+
+***
+
+* MAIN - 내 정보🙋‍♀️
+  * [관심 책방 조회]()
+  * [북마크 업데이트]()
+  * [최근 본 책방 조회]()
+  * [프로필 사진 업데이트]()
+
+***
+
+* 검색🔍
+  * [키워드 및 텍스트 검색]()
