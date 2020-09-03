@@ -7,9 +7,9 @@
 ***
 
 * MAIN - 추천👍
-  * [책방 8개 추천](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-8%EA%B0%9C-%EC%B6%94%EC%B2%9C)
-  * [책방 자세히](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%9E%90%EC%84%B8%ED%9E%88)
-  * [책방 자세히_활동 탭](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%9E%90%EC%84%B8%ED%9E%88_%ED%99%9C%EB%8F%99-%ED%83%AD)
+  * [책방 8개 추천⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-8%EA%B0%9C-%EC%B6%94%EC%B2%9C)
+  * [책방 자세히⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%9E%90%EC%84%B8%ED%9E%88)
+  * [책방 자세히_활동 탭⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%9E%90%EC%84%B8%ED%9E%88_%ED%99%9C%EB%8F%99-%ED%83%AD)
 
 
 ***
@@ -24,11 +24,11 @@
 ***
 
 * MAIN - 내 정보🙋‍♀️
-  * [관심 책방 조회](https://github.com/yourCozy/cozy-Server/wiki/%EA%B4%80%EC%8B%AC%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
-  * [북마크 업데이트](https://github.com/yourCozy/cozy-Server/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
-  * [최근 본 책방 조회](https://github.com/yourCozy/cozy-Server/wiki/%EC%B5%9C%EA%B7%BC-%EB%B3%B8-%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
+  * [관심 책방 조회⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EA%B4%80%EC%8B%AC%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
+  * [북마크 업데이트⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EB%B6%81%EB%A7%88%ED%81%AC-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
+  * [최근 본 책방 조회⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B5%9C%EA%B7%BC-%EB%B3%B8-%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
   * [프로필 사진 업데이트](https://github.com/yourCozy/cozy-Server/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%82%AC%EC%A7%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
-  * [취향 등록](https://github.com/yourCozy/cozy-Server/wiki/%EC%B7%A8%ED%96%A5-%EB%93%B1%EB%A1%9D)
+  * [취향 등록⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B7%A8%ED%96%A5-%EB%93%B1%EB%A1%9D)
   * [취향 수정](https://github.com/yourCozy/cozy-Server/wiki/%EC%B7%A8%ED%96%A5-%EC%88%98%EC%A0%95)
 
 ***
