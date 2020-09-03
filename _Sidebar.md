@@ -9,13 +9,14 @@
 * MAIN - 추천👍
   * [책방 8개 추천⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-8%EA%B0%9C-%EC%B6%94%EC%B2%9C)
   * [책방 상세⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%83%81%EC%84%B8)
+  * [책방 상세_책방 피드⭕️]()
   * [책방 상세_활동 피드⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%83%81%EC%84%B8_%ED%99%9C%EB%8F%99-%ED%94%BC%EB%93%9C)
 
 
 ***
 
 * MAIN - 지역🌏
-  * 지역별 조회⭕️
+  * [지역별 조회⭕️]()
 
 ***
 
