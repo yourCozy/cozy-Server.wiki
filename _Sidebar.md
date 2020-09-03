@@ -20,7 +20,7 @@
 ***
 
 * MAIN - 활동💖
-  * 책방별 활동 조회⭕️
+  * [책방별 활동 조회⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9%EB%B3%84-%ED%99%9C%EB%8F%99-%EC%A1%B0%ED%9A%8C)
   * 활동 상세 조회⭕️
   * 카테고리별 활동 조회(마감 임박순)⭕️
   * 카테고리별 활동 조회(최신순)
