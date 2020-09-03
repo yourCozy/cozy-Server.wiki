@@ -24,7 +24,7 @@
 ***
 
 * MAIN - 내 정보🙋‍♀️
-  * [관심 책방 조회]()
+  * [관심 책방 조회](https://github.com/yourCozy/cozy-Server/wiki/%EA%B4%80%EC%8B%AC%EC%B1%85%EB%B0%A9-%EC%A1%B0%ED%9A%8C)
   * [북마크 업데이트]()
   * [최근 본 책방 조회]()
   * [프로필 사진 업데이트]()
