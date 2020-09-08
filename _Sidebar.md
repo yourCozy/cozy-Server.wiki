@@ -37,6 +37,7 @@
   * [프로필 사진 업데이트](https://github.com/yourCozy/cozy-Server/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%EC%82%AC%EC%A7%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
   * [취향 등록(온보딩)⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B7%A8%ED%96%A5-%EB%93%B1%EB%A1%9D)
   * [취향 수정](https://github.com/yourCozy/cozy-Server/wiki/%EC%B7%A8%ED%96%A5-%EC%88%98%EC%A0%95)
+  * [내 정보 페이지⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EB%82%B4-%EC%A0%95%EB%B3%B4-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C)
 
 ***
 
