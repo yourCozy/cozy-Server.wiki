@@ -42,4 +42,4 @@
 ***
 
 * 검색🔍
-  * 키워드 및 텍스트 검색
+  * [키워드 검색](https://github.com/yourCozy/cozy-Server/wiki/%EA%B2%80%EC%83%89-%ED%8E%98%EC%9D%B4%EC%A7%80)
