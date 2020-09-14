@@ -27,7 +27,10 @@
   * [책방별 활동 조회⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%83%81%EC%84%B8_%ED%99%9C%EB%8F%99-%ED%94%BC%EB%93%9C)
   * [활동 상세 조회⭕️](https://github.com/yourCozy/cozy-Server/wiki/%ED%99%9C%EB%8F%99-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
   * [카테고리별 활동 조회(마감 임박순)⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%ED%99%9C%EB%8F%99-%EC%A1%B0%ED%9A%8C(%EB%A7%88%EA%B0%90-%EC%9E%84%EB%B0%95%EC%88%9C))
-  * [책방 활동 댓글](https://github.com/yourCozy/cozy-Server/wiki/%ED%99%9C%EB%8F%99-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
+  * [책방 활동 댓글 작성](https://github.com/yourCozy/cozy-Server/wiki/%ED%99%9C%EB%8F%99-%EB%8C%93%EA%B8%80-%EC%9E%91%EC%84%B1)
+  * [책방 활동 댓글 수정]
+  * [책방 활동 댓글 삭제]
+  * [책방 활동별 댓글 조회]
   * 카테고리별 활동 조회(최신순)
 ***
 
