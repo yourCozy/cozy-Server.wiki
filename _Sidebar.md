@@ -14,7 +14,8 @@
   * [책방 상세⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%83%81%EC%84%B8)
   * [책방 상세_책방 피드⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%83%81%EC%84%B8_%EC%B1%85%EB%B0%A9-%ED%94%BC%EB%93%9C)
   * [책방 상세_활동 피드⭕️](https://github.com/yourCozy/cozy-Server/wiki/%EC%B1%85%EB%B0%A9-%EC%83%81%EC%84%B8_%ED%99%9C%EB%8F%99-%ED%94%BC%EB%93%9C)
-
+  * [간단후기 작성](https://github.com/yourCozy/cozy-Server/wiki/%EA%B0%84%EB%8B%A8%ED%9B%84%EA%B8%B0-%EC%9E%91%EC%84%B1)
+  * [간단후기 조회](https://github.com/yourCozy/cozy-Server/wiki/%EA%B0%84%EB%8B%A8%ED%9B%84%EA%B8%B0-%EC%A1%B0%ED%9A%8C)
 
 ***
 
